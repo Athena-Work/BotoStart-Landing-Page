@@ -1,0 +1,596 @@
+@media screen and (max-width: 768px) {
+    body {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+        
+    } 
+
+
+    .hero {
+        width: 100%;
+        height: auto;
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__title {
+        width: 100%;
+        order: 1; 
+        align-items: center;
+    }
+
+    .hero__logo {
+        order: 2; 
+      width: 262px;
+      height: 262px;
+        justify-content: center;
+        margin: 50px 0;
+    }
+
+    .hero__button {
+        order: 3; 
+        margin: 0 auto 20px auto;
+        width: 220px;
+        height: 42px;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 38px;
+        font-size: 16px;
+      top: 100%;
+    }
+
+.hero__title .hero__heading {
+  text-align: center;
+  font-size: 28px;
+}
+
+.hero__title .hero__subtitle {
+  text-align: center;
+  font-size: 24px;
+}
+
+.hero__title .hero__description {
+  text-align: center;
+  font-size: 20px;
+}
+.Container{
+  flex-direction: column;
+}
+.container-right-side{
+  width: 100%;
+  padding: 0 20px;
+}
+
+.why-us {
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+     width: 100%;
+    gap: 40px;
+    margin-top: 100px;
+  }
+
+  .why-us__menu {
+    width: 100%;
+}
+.why-us__menu-list{
+  border-radius: 0;
+  -webkit-border-radius:0;
+}
+  .bootcamp-price {
+    width: 100vw;
+    display: flex;
+    height: 67px;
+    justify-content: space-between;
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+    position: sticky;
+    top: 20px;
+}
+  .bootcamp-prices_all{
+  width: 40%;
+  }
+  .bootcamp-price__button{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .bootcamp-price__new-title{
+  font-weight: 600;
+font-size: 12px;
+line-height: 100%;
+}
+ .bootcamp-price__old-title{
+  font-weight: 600;
+font-size: 12px;
+line-height: 100%;
+}
+.bootcamp-price__new-number{
+  font-weight: 600;
+font-size: 12px;
+line-height: 100%;
+}
+.bootcamp-price__old-number{
+font-weight: 600;
+font-size: 12px;
+line-height: 100%;
+text-align: center;
+text-decoration: line-through;
+
+  }
+  .bootcamp-price__old{
+    margin: 10px 0px;
+  }
+  .overview__svg-line{
+    display: none;
+  }
+
+    .responsive-mobile {
+      display: block;
+      top: 10%;
+      left: 0%;
+      width: 100px;
+      height: 700px;
+  
+}
+.overview__item{
+  display: flex;
+  flex-direction: row-reverse;
+  
+}
+
+.overview{
+  min-height: 900px;
+}
+.overview .overview__container{
+margin: 80px 0px 20p
+}
+
+.overview__item-desc {
+  width: 200px;
+}
+.item1{
+    left: 10%;
+        top: 0%;
+}
+.item5{
+    left:14%; 
+top:220%;
+  flex-direction: row-reverse;
+}
+.item2{
+left: 0%; top: 56%;
+  flex-direction: row-reverse;
+}
+.item3{
+left: 18%; top:105%;
+  flex-direction: row-reverse;
+
+}
+.item4{
+left: 0%; top:170%;
+}
+
+
+.why-us__menu-list {
+  display: flex;
+  position: sticky;
+  top: 30px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap;
+  gap: 20px;
+  scrollbar-width: none; 
+  height: 53px;
+  margin: 0px;
+}
+.bootcamp-price__button{
+  display: none;
+}
+.bootcamp-price__button-responsive{
+  width: 112px;
+height: 36px;
+border-radius: 10px;
+padding-top: 8px;
+padding-right: 37px;
+padding-bottom: 8px;
+padding-left: 33px;
+gap: 16px;
+background-color: #8A6EF8;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 5px;
+}
+.bootcamp-price__button-responsive a{
+font-weight: 700;
+font-style: Bold;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #ffffff;
+}
+
+.why-us__menu-list::-webkit-scrollbar {
+  display: none; 
+}
+
+  .why-us__menu-list .why-us__menu-item a{
+    font-size: 16px;
+  }
+  .bootcamp-price__title{
+    display: none;
+  }
+
+  .why-us__text {
+    font-size: 18px;
+  }
+  .bootcamp-features {
+  width: 100%;
+  padding: 0;
+  margin: 50px auto;
+}
+
+  .bootcamp-features .bootcamp-features__list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 16px;
+}
+
+.bootcamp-features__title{
+  line-height: 30px;
+font-weight: 700;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+line-height: 40px;
+
+}
+.bootcamp-features__item {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 16px;
+background-color: #FFFFFF; 
+ box-shadow: 0px 0px 22px 10px #E4A4FF29;
+ padding: 15px;
+}
+.overview .overview__container{
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+.chapters__item-title{
+      display: flex;
+    height: 30px;
+    justify-content: space-between;
+}
+.chapters {
+    padding: 15px;
+  }
+  .chapters__header p {
+    font-size: 24px;
+  }
+  .chapters__item-title {
+    font-size: 18px;
+  }
+  .about-teacher__title{
+  font-size: 20px;
+  }
+  .about-teacher__body{
+  flex-direction: column;
+  }
+.about-teacher__body .about-teacher__body-image img{
+width: 92%;
+}
+.about-teacher__body-detail{
+  margin-top: 20px;
+}
+about-teacher__body-detail p:first-child {
+font-size: 24px;
+
+
+}
+
+.about-teacher__body-detail p:nth-child(2) {
+
+font-size: 16px;
+
+}
+
+.about-teacher__body-detail p:nth-child(3) {
+
+font-size: 14px;
+
+}
+.footer {
+    padding: 20px;
+    margin: 20px auto 10px;
+    position: relative;
+  }
+
+  .footer__title{
+    font-size: 20px;
+  }
+  .footer__body {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+   
+  }
+
+    .footer__body-peragmatica2 img {
+   display: none;
+  }
+
+  .footer__body-peragmatica img {
+    position: absolute;
+    top: -163px;
+    right: 0;
+    width: 150px;
+  }
+
+  .footer__body-peragmatica2 {
+  display: none;
+  }
+
+  .footer__body-dropdown {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+  }
+  .footer__body-dropdown-title div{
+    font-size: 14px;
+  }
+  .footer__body-dropdown-item p{
+    font-size: 11px;
+  }
+
+  .footer__body-dropdown-item {
+    width: 100%;
+    padding: 12px;
+  }
+
+.bootcamp-price {
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background-color: #fff;
+  z-index: 10; 
+  padding: 10px 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+}
+@media screen and (max-width:1024px) and (min-width:769px){
+     .hero{
+        max-width:1000px ;
+        width: 100%;
+     }
+    
+    .hero__title{
+        width: 50%;
+    }
+     .hero__logo {
+      width: 250px;
+      height: 270px;
+        justify-content: center;
+        margin: 50px 0;
+    }
+    .hero__button {
+    width: 197px;
+    height: 47px;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 8px 48px;
+    gap: 16px;
+    background-color: #8A6EF8;
+    position: absolute;
+    top: 79%;
+    }
+    .hero__button a {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+}
+    
+    .hero__title .hero__heading {
+  
+  font-size: 32px;
+}
+
+.hero__title .hero__subtitle {
+  
+  font-size: 32px;
+
+}
+.hero__title .hero__description {
+  
+  font-size: 22px;
+  line-height: 33px;
+}
+
+.why-us {
+    flex-direction: column;
+    align-items: center;
+       max-width: 1000px;
+        width: 100%;
+    gap: 40px;
+  }
+
+  .why-us__menu {
+    width: 100%;
+  }
+
+  .bootcamp-price {
+    width: 70%;
+    margin: 0 auto;
+    position: static;
+  }
+
+  .why-us__menu-list {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 18px;
+      overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap;
+  gap: 20px;
+  scrollbar-width: none; 
+  }
+
+  .why-us__text {
+    font-size: 18px;
+  }
+  .bootcamp-features{
+   max-width: 1000px;
+  width: 100%;
+}
+.bootcamp-features .bootcamp-features__list{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+.bootcamp-features__item{
+    width: 220px;
+height: 280px;
+border-radius: 16px;
+background-color: #FFFFFF; 
+ box-shadow: 0px 0px 22px 10px #E4A4FF29;
+ padding: 15px;
+
+}
+}
+
+
+
+@media screen and (max-width:1200px) and (min-width:1025px){
+     .hero{
+        max-width:1000px ;
+        width: 100%;
+     }
+    
+    .hero__logo {
+           width: 305px;
+      height: 290px;
+        justify-content: center;
+        margin: 50px 0;
+    }
+    .hero__button {
+    width: 230px;
+    height: 47px;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 8px 40px;
+    gap: 16px;
+    background-color: #8A6EF8;
+    position: absolute;
+    top: 76%;
+    }
+    .hero__button a {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+}
+    
+    .hero__title .hero__heading {
+  
+  font-size: 32px;
+}
+
+.hero__title .hero__subtitle {
+  
+  font-size: 32px;
+
+}
+.hero__title .hero__description {
+  
+  font-size: 22px;
+}
+.why-us{
+   max-width: 1000px;
+  width: 100%;
+}
+.why-us__menu-list{
+  height: 52px;
+  gap: 14px; 
+  justify-content: space-around;
+    overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap;
+  gap: 20px;
+  scrollbar-width: none; 
+}
+
+.why-us__menu-list .why-us__menu-item a{
+  font-size: 18px;
+}
+.bootcamp-price{
+  width: 33%;
+}
+.bootcamp-price__new .bootcamp-price__new-title{
+    font-size: 16px;
+}
+.bootcamp-features{
+   max-width: 1000px;
+  width: 100%;
+}
+.bootcamp-features .bootcamp-features__list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 16px;
+}
+.bootcamp-features__item{
+    width: 240px;
+height: 280px;
+border-radius: 16px;
+background-color: #FFFFFF; 
+ box-shadow: 0px 0px 22px 10px #E4A4FF29;
+ padding: 15px;
+
+}
+}  
+ @media screen and (min-width:1200px) and (max-width:1391px) {
+ .bootcamp-features{
+   max-width: 1000px;
+  width: 100%;
+}
+.bootcamp-features__item{
+    width: 210px;
+height: 280px;
+border-radius: 16px;
+background-color: #FFFFFF; 
+ box-shadow: 0px 0px 22px 10px #E4A4FF29;
+ padding: 15px;
+
+}
+.bootcamp-features .bootcamp-features__list{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+.why-us__menu-list  li a{
+  font-size: 17px;
+}
+
+} 
